@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "立体仓库招投标采购机会雷达"
+display_name_en: "Automated Warehouse Tender Opportunity Radar"
+short_description: "查询自动化立体仓库招投标采购机会"
+description: "查询自动化立体仓库（AS/RS）整体系统招投标采购机会，覆盖高层货架、堆垛机、出入库输送、提升机、WMS/WCS、自动控制系统及系统集成交钥匙工程；按系统构成、技术配置、采购阶段、资质工期、金额口径和原文证据整理；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $automated-warehouse-tender-opportunity-radar 查询自动化立体仓库招投标采购机会，并保留系统构成、技术配置、资质工期和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天自动化立体库和仓储系统集成招投标项目，先看第1页。"
+  - "查高层货架、堆垛机、输送分拣与WMS/WCS集成的立体库整体工程，区分设备与系统集成分项。"
+  - "分析近6个月自动化立体仓库项目中标线索，说明系统构成、技术配置和金额口径。"
+examples_en:
+  - "Find nationwide AS/RS and warehouse system integration tenders from the past 30 days, starting with page one."
+  - "Find turnkey automated warehouses with high-bay racking, stacker cranes, conveyors and WMS/WCS, separating equipment and integration."
+  - "Analyze six months of automated warehouse awards by system composition, technical configuration and amount basis."
+interface:
+  display_name: "立体仓库招投标采购机会雷达"
+  short_description: "查询自动化立体仓库招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $automated-warehouse-tender-opportunity-radar 查询自动化立体仓库招投标采购机会。"
